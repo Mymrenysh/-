@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мышатина</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+</head>
+<body>
+    <div class="scene">
+        <!-- SVG Линия со стрелкой -->
+        <svg class="line-svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+            <defs>
+                <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                    <path d="M0,0 L10,5 L0,10 Z" fill="#ff4d6d" />
+                </marker>
+            </defs>
+            <path d="M100,150 C250,50 350,50 450,120 C600,200 700,50 850,150 C1000,300 950,500 800,450 C600,400 450,600 400,500 C300,400 150,600 150,750 C150,850 550,900 650,800 C750,700 630,600 650,850 C660,900 750,880 790,860" 
+                  fill="none" stroke="#ff4d6d" stroke-width="3" stroke-dasharray="8,8" marker-end="url(#arrow)" />
+        </svg>
+
+        <!-- 7 Карточек -->
+        <div class="card c1"><img src="photo1.jpg"><h3>Сияй</h3><p>С Днём Рождения, Мышатина🖤</p></div>
+        <div class="card c2"><img src="photo2.jpg"><h3>Мечтай</h3><p>Пусть твоя взрослая жизнь будет круче, чем те детские фантазии, и пусть сбывается всё, о чём даже не смела мечтать</p></div>
+        <div class="card c3"><img src="photo3.jpg"><h3>Люби</h3><p>Живи в моменте, сияй изнутри: люби и будь любимой</p></div>
+        <div class="card c4"><img src="photo4.jpg"><h3>Твори</h3><p>Твори. Вытворяй. Будь собой</p></div>
+        <div class="card c5"><img src="photo5.jpg"><h3>Смейся</h3><p>Стирай границы, нарушай правила и просто смейся от души</p></div>
+        <div class="card c6 highlight"><img src="photo6.jpg"><h3>Будь собой</h3><p>Ты уникальна</p></div>
+        <div class="card c7"><img src="photo7.jpg"><h3>Чувствуй</h3><p>Доверяй себе</p></div>
+
+        <div class="heart-end">❤️</div>
+        <div class="signature">P.S.: С одного горшка и дальше..моментов будет еще много! Люблю.</div>
+    </div>
+</body>
+</html>
